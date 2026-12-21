@@ -1,4 +1,11 @@
 /* ===== CHOOSE YOUR LOGO: 1, 2, 3 or 4 (see logo-options.html) ===== */
+
+const favicon = document.createElement('link');
+favicon.rel = 'icon';
+favicon.type = 'image/svg+xml';
+favicon.href = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b2a5b'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='42' font-weight='700' text-anchor='middle' fill='white'%3ET%3C/text%3E%3C/svg%3E";
+document.head.appendChild(favicon);
+
 const SELECTED_LOGO = 4;
 const T = (inner) => `<svg viewBox="0 0 230 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TRELMONT GROUP">${inner}</svg>`;
 const TXT = (x) => `<text x="${x}" y="25" font-family="Poppins,sans-serif" font-weight="700" font-size="19" letter-spacing="1.5" fill="currentColor">TRELMONT</text><text x="${x}" y="41" font-family="Poppins,sans-serif" font-weight="500" font-size="10.5" letter-spacing="6" fill="#f4511e">GROUP</text>`;
